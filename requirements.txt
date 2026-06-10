@@ -1,0 +1,4 @@
+customtkinter==5.2.2
+requests>=2.34.2
+pillow>=12.2.0
+matplotlib
