@@ -93,21 +93,24 @@ Unlike traditional weather applications, this dashboard combines **beautiful des
 
 ### 🏠 Dashboard Overview
 
-![Dashboard](screenshots/dashboard-home.png)
+![Dashboard](screenshots/Screenshot%202026-06-11%20020304.png)
 
-### 📈 Temperature Trend Analytics
+### 📊 Weather Statistics
 
-![Temperature Trend](screenshots/temperature-chart.png)
+![Weather Stats](screenshots/Screenshot%202026-06-11%20020309.png)
 
-### 🌦 Weather Statistics
+### 📈 Temperature Trend
 
-![Weather Stats](screenshots/weather-stats.png)
+![Temperature Trend](screenshots/Screenshot%202026-06-11%20020313.png)
 
-### 📅 5-Day Forecast
+### 🌦️ 5-Day Forecast
 
-![Forecast](screenshots/forecast-cards.png)
+![Forecast](screenshots/Screenshot%202026-06-11%20020319.png)
 
----
+### 🌍 Current Weather Details
+
+![Current Weather](screenshots/Screenshot%202026-06-11%20020324.png)
+
 
 ## 🛠 Technology Stack
 
